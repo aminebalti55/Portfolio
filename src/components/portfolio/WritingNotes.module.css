@@ -1,0 +1,29 @@
+.section { background: #f1eee6; color: #292b25; padding: 15px clamp(24px, 5vw, 90px) 95px; overflow: clip; }
+.inner { max-width: 1420px; margin: 0 auto; }
+.masthead { display: flex; justify-content: space-between; gap: 25px; padding-bottom: 20px; border-bottom: 1px solid #cbc9bf; color: #747569; font-size: 12px; line-height: 1.6; }
+.header { position: relative; display: flex; align-items: center; min-height: clamp(410px, 39vw, 560px); margin-block: 24px 35px; }
+.copy { position: relative; z-index: 2; width: 65%; padding-block: 40px; }
+.section .copy h2 { font: 600 clamp(65px, 8.3vw, 128px)/.95 var(--font-display), sans-serif; letter-spacing: -.066em; }
+.section .copy h2 > span { color: #e25a2c; }
+.section .copy p { font-size: 15px; line-height: 1.85; color: #75786a; margin-top: 29px; }
+.artwork { position: absolute; right: -2%; top: -1%; width: 48%; height: 104%; pointer-events: none; }
+.artwork img { width: 100%; height: 100%; object-fit: contain; }
+.section .listLabel { display: flex; align-items: center; justify-content: space-between; gap: 25px; font-size: 12px; color: #73776a; padding-bottom: 18px; }
+.listLabel > span { color: #959585; font-size: 11px; }
+.readingList { position: relative; z-index: 2; }
+.entry { border-top: 1px solid #cbc9bf; }.entry:last-child { border-bottom: 1px solid #cbc9bf; }
+.article { display: grid; grid-template-columns: 155px minmax(0,1fr) 75px 55px; align-items: center; gap: 30px; min-height: 150px; padding: 30px 0; }
+.category { font-size: 12px; color: #838677; }
+.section .article h3 { font: 550 clamp(25px, 2.7vw, 41px)/1.15 var(--font-display), sans-serif; letter-spacing: -.045em; max-width: 760px; transition: color .25s, transform .35s; }
+.readTime { font-size: 11px; color: #949582; white-space: nowrap; justify-self: end; }
+.arrow { width: 50px; height: 50px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #c7c9bb; color: #69715e; transition: color .25s, border-color .25s, background .25s, transform .35s; }
+.article:hover h3, .article:focus-visible h3 { color: #c9512c; transform: translateX(7px); }
+.article:hover .arrow, .article:focus-visible .arrow { color: #fff8ef; background: #d95a2e; border-color: #d95a2e; transform: rotate(45deg); }
+.section .signoff { color: #898b7a; font-size: 12px; margin-top: 24px; }
+@media (max-width: 1050px) { .article { grid-template-columns: 115px minmax(0,1fr) 65px 42px; gap: 20px; min-height: 140px; }.arrow { width: 40px; height: 40px; }.arrow svg { width: 23px; }.category { font-size: 11px; }.header { min-height: 395px; }.section .copy h2 { font-size: 8.1vw; } }
+@media (max-width: 700px) {
+  .section { padding: 10px 22px 60px; }.masthead { font-size: 10px; gap: 25px; padding-bottom: 16px; }.masthead > span:last-child { text-align: right; max-width: 110px; }
+  .header { display: block; margin-top: 30px; margin-bottom: 27px; min-height: 0; padding-bottom: 0; }.copy { width: 100%; padding-block: 0; }.section .copy h2 { font-size: clamp(52px, 13vw, 87px); }.section .copy p { font-size: 13px; line-height: 1.8; margin-top: 22px; }.artwork { position: relative; top: auto; right: auto; height: auto; aspect-ratio: 1; width: 90%; margin: 8px -10px -6px auto; transform: none !important; }.artwork img { display: block; }
+  .section .listLabel { font-size: 11px; padding-bottom: 15px; }.listLabel > span { font-size: 10px; }.article { grid-template-columns: 1fr 39px; gap: 12px 17px; padding-block: 25px; min-height: 0; }.category { grid-column: 1; font-size: 11px; }.section .article h3 { grid-column: 1; grid-row: 2; font-size: clamp(26px, 6.8vw, 38px); line-height: 1.15; }.readTime { grid-column: 1; grid-row: 3; justify-self: start; font-size: 10px; }.arrow { grid-column: 2; grid-row: 2; width: 38px; height: 38px; }.arrow svg { width: 21px; }.article:hover h3, .article:focus-visible h3 { transform: none; }.section .signoff { font-size: 11px; margin-top: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .article h3, .arrow { transition: none; }.article:hover h3, .article:focus-visible h3, .article:hover .arrow, .article:focus-visible .arrow { transform: none; } }

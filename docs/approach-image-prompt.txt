@@ -1,0 +1,11 @@
+Asset: public/images/brand/generated/think-make-hands-v1.webp
+Generated with the built-in imagegen tool. PNG encoded as WebP with alpha preserved.
+Conceptual collage; not a photograph of Amine.
+
+Visual research:
+https://adrienlaurent.fr/about
+https://www.adhamdannaway.com/about
+Dribbble portfolio previews viewed in Google Images; Dribbble itself required human verification.
+
+Prompt:
+Use case: photorealistic-natural. Asset type: transparent photographic cutout collage for a personal product engineer portfolio, composed behind and around oversized typography on a warm ivory website. Generate a high-end, art-directed black-and-white analog photographic collage of TWO separate human hands with tools. At upper left: a natural adult hand with a dark long sleeve holding a sharpened graphite pencil between thumb and index finger, gesturing diagonally toward the center. At lower right: another natural adult hand on a small plain black computer mouse, wrist and forearm entering from the right edge. Both are isolated cutouts, not connected, leaving a large open diagonal band through the center for website typography. High contrast silver gelatin photo, subtle authentic film grain, crisp skin texture, realistic anatomy and realistic pencil and mouse, graphic silhouette, no faces. Keep both complete hands and tools comfortably within the image bounds, wrist/sleeve ends may be cleanly cropped. Wide landscape 3:2 composition. Strictly monochrome, no orange in this image, no text or letters, no logos, no background, no desk, no drop shadow, no border, no extra objects, no 3D render, no clay, no smooth plastic skin, no illustrated sketch, no drawn arrows. Real transparent background. This is conceptual editorial collage artwork, not a photograph of a named real person.

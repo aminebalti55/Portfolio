@@ -1,0 +1,194 @@
+{
+  "/images/projects/compass/current-2026/overview.jpg": {
+    "width": 1434,
+    "height": 996
+  },
+  "/images/projects/compass/current-2026/map.jpg": {
+    "width": 1440,
+    "height": 1000
+  },
+  "/images/projects/compass/current-2026/alerts.jpg": {
+    "width": 1434,
+    "height": 996
+  },
+  "/images/projects/compass/current-2026/maintenance.jpg": {
+    "width": 1434,
+    "height": 996
+  },
+  "/images/projects/compass/current-2026/fuel.jpg": {
+    "width": 1434,
+    "height": 996
+  },
+  "/images/projects/compass/current-2026/assistant-missions.jpg": {
+    "width": 1440,
+    "height": 1000
+  },
+  "/images/projects/compass/current-2026/assistant-conversation.jpg": {
+    "width": 1440,
+    "height": 1000
+  },
+  "/images/projects/invoicebirds/current-2026/dashboard.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/invoicebirds/current-2026/proposals.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/invoicebirds/current-2026/builder.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/projects/invoicebirds/current-2026/invoices.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/invoicebirds/current-2026/collections.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/invoicebirds/current-2026/expenses.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/invoicebirds/current-2026/tax-reports.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/invoicebirds/current-2026/received-invoices.jpg": {
+    "width": 1270,
+    "height": 714
+  },
+  "/images/projects/fledem/fledem-telemetry-cover-v1.png": {
+    "width": 1586,
+    "height": 992
+  },
+  "/images/projects/easyrhis/dashbiard.png": {
+    "width": 1918,
+    "height": 1018
+  },
+  "/images/projects/easyrhis/emloyees.png": {
+    "width": 1908,
+    "height": 1028
+  },
+  "/images/projects/easyrhis/franchises.png": {
+    "width": 1915,
+    "height": 985
+  },
+  "/images/projects/easyrhis/workflows.png": {
+    "width": 1918,
+    "height": 1023
+  },
+  "/images/projects/easyrhis/employee_portal.png": {
+    "width": 1917,
+    "height": 1015
+  },
+  "/images/projects/autoally/live-2026/marketplace-listings.png": {
+    "width": 1920,
+    "height": 889
+  },
+  "/images/projects/autoally/carmarketplacedetails.png": {
+    "width": 1918,
+    "height": 1023
+  },
+  "/images/projects/autoally/listcar.png": {
+    "width": 1918,
+    "height": 893
+  },
+  "/images/projects/autoally/messages.png": {
+    "width": 1918,
+    "height": 1020
+  },
+  "/images/projects/live-screenshots/romorquage-live-01-hero.png": {
+    "width": 1920,
+    "height": 893
+  },
+  "/images/projects/romorquage/professionaltowing.png": {
+    "width": 1895,
+    "height": 1020
+  },
+  "/images/projects/romorquage/professionalequipement.png": {
+    "width": 1918,
+    "height": 1030
+  },
+  "/images/projects/romorquage/needatowsection.png": {
+    "width": 1918,
+    "height": 1030
+  },
+  "/images/projects/fallen-throne/live/board-complete.avif": {
+    "width": 1440,
+    "height": 900
+  },
+  "/images/projects/fallen-throne/live/board-desktop-1440.avif": {
+    "width": 1277,
+    "height": 900
+  },
+  "/images/projects/fallen-throne/live/board-mobile-430.avif": {
+    "width": 430,
+    "height": 932
+  },
+  "/images/projects/fallen-throne/live/join-mobile-430.avif": {
+    "width": 430,
+    "height": 932
+  },
+  "/images/projects/pulse/pulse-01-inbox-overview.png": {
+    "width": 1920,
+    "height": 893
+  },
+  "/images/projects/pulse/pulse-03-sources-page.png": {
+    "width": 1920,
+    "height": 893
+  },
+  "/images/projects/pulse/pulse-04-saved-search-modal.png": {
+    "width": 1920,
+    "height": 893
+  },
+  "/images/projects/pulse/pulse-05-bundle-picker.png": {
+    "width": 1920,
+    "height": 893
+  },
+  "/images/projects/pulse/pulse-08-cmd-palette.png": {
+    "width": 1920,
+    "height": 893
+  },
+  "/images/projects/Atlas/dashboard.png": {
+    "width": 1918,
+    "height": 957
+  },
+  "/images/projects/Atlas/expenses.png": {
+    "width": 1918,
+    "height": 975
+  },
+  "/images/projects/Atlas/income.png": {
+    "width": 1918,
+    "height": 972
+  },
+  "/images/projects/Atlas/saving.png": {
+    "width": 1918,
+    "height": 981
+  },
+  "/images/projects/Atlas/reports.png": {
+    "width": 1918,
+    "height": 938
+  },
+  "/images/projects/cassandra/dashboard.png": {
+    "width": 1901,
+    "height": 1027
+  },
+  "/images/projects/cassandra/today_condition.png": {
+    "width": 1896,
+    "height": 1023
+  },
+  "/images/projects/cassandra/section3.png": {
+    "width": 1907,
+    "height": 1018
+  },
+  "/images/projects/cassandra/mymedication_asthma.png": {
+    "width": 1897,
+    "height": 1022
+  },
+  "/images/projects/cassandra/dashboard2.png": {
+    "width": 1900,
+    "height": 1027
+  }
+}
