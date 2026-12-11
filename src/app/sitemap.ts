@@ -13,6 +13,7 @@ const workSlugs = [
   "compass",
   "cassandra",
   "easyrhis",
+  "qartia",
   "romorquage",
 ];
 

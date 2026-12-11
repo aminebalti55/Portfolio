@@ -1,12 +1,22 @@
 import type { Metadata } from "next";
-import { WorkGallery } from "@/components/work/WorkGallery";
+import { Header } from "@/components/site/Header";
+import { Footer } from "@/components/site/Footer";
+import { StartProject } from "@/components/site/StartProject";
+import { WorkPage } from "@/components/work/WorkPage";
 
 export const metadata: Metadata = {
   title: "Selected Work",
-  description: "Explore client platforms and independent products by Amine Balti. Fleet operations, billing, marketplaces, and more—through the decisions and engineering behind each build.",
+  description: "Eleven projects by Med Amine Balti: seven built for clients, four of his own. Fleet tracking, invoicing, marketplaces and more.",
   alternates: { canonical: "/work" },
 };
 
-export default function WorkPage() {
-  return <WorkGallery />;
+export default function Page() {
+  return (
+    <>
+      <Header />
+      <WorkPage />
+      <StartProject />
+      <Footer />
+    </>
+  );
 }

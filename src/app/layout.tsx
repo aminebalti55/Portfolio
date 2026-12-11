@@ -1,82 +1,48 @@
-import type { Metadata } from "next";
-import { Geist_Mono, Inter_Tight, Manrope, Press_Start_2P, Syne, VT323 } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Host_Grotesk, JetBrains_Mono } from "next/font/google";
 import { ViewTransitions } from "next-view-transitions";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Providers } from "@/components/providers/Providers";
 import { SITE_URL, SITE_NAME, person } from "@/lib/site";
+import { MotionRoot } from "@/components/site/Reveal";
 import "./globals.css";
 
-const manrope = Manrope({
-  variable: "--font-manrope",
-  subsets: ["latin"],
-});
+const host = Host_Grotesk({ variable: "--font-host", subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"] });
+const mono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"], weight: ["400"] });
 
-const interTight = Inter_Tight({
-  variable: "--font-display",
-  subsets: ["latin"],
-});
-
-const syne = Syne({
-  variable: "--font-art",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const pressStart = Press_Start_2P({
-  variable: "--font-pixel-display",
-  weight: "400",
-  subsets: ["latin"],
-});
-
-const vt323 = VT323({
-  variable: "--font-pixel-body",
-  weight: "400",
-  subsets: ["latin"],
-});
+export const viewport: Viewport = { themeColor: "#100706", colorScheme: "dark" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Med Amine Balti — Senior Full-Stack Product Engineer",
+    default: "Med Amine Balti — Product Engineer",
     template: "%s · Med Amine Balti",
   },
   description:
-    "Med Amine Balti is a Tunisia-based senior full-stack engineer building production SaaS, internal tools, and AI workflows with React, Next.js, NestJS, and PostgreSQL. Available for senior remote freelance and contract work across EU and US time zones.",
+    "Med Amine Balti is a Tunisia-based product engineer building production SaaS and internal tools end to end with React, Next.js, NestJS and PostgreSQL. Remote, with EU and US overlap.",
   keywords: [
-    "Med Amine Balti", "full-stack developer", "full-stack product engineer", "freelance full-stack engineer",
+    "Med Amine Balti", "product engineer", "full-stack developer", "freelance full-stack engineer",
     "hire full-stack developer", "Next.js developer", "React developer",
-    "TypeScript", "NestJS", "Spring Boot", "PostgreSQL",
-    "SaaS developer", "MVP developer", "AI workflow developer",
-    "freelance developer Tunisia", "remote contract developer",
+    "TypeScript", "NestJS", "PostgreSQL", "SaaS developer", "remote contract developer",
   ],
   authors: [{ name: person.name, url: SITE_URL }],
   creator: person.name,
   publisher: person.name,
   alternates: { canonical: SITE_URL },
-  icons: {
-    icon: [{ url: "/mab-icon.svg?v=2", type: "image/svg+xml" }],
-    shortcut: "/mab-icon.svg?v=2",
-  },
+  icons: { icon: [{ url: "/brand/logo.svg", type: "image/svg+xml" }], shortcut: "/brand/logo.svg" },
   category: "technology",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Med Amine Balti — Senior Full-Stack Product Engineer",
-    description:
-      "Senior full-stack engineer (React, Next.js, NestJS, PostgreSQL) shipping production SaaS, internal tools, and AI workflows end to end. Open to remote freelance and contract work.",
+    title: "Med Amine Balti — Product Engineer",
+    description: "Senior product engineering for complex SaaS and internal tools, owned end to end.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Med Amine Balti — Senior Full-Stack Product Engineer",
-    description:
-      "Production SaaS, internal tools, and AI workflows. React + Next.js + NestJS + PostgreSQL. Remote, EU/US time zones.",
+    title: "Med Amine Balti — Product Engineer",
+    description: "Senior product engineering for complex SaaS and internal tools, owned end to end.",
   },
   robots: {
     index: true,
@@ -85,26 +51,23 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+// Runs before first paint: the intro plays once per session, on the home page only.
+const introGate = `try{var d=document.documentElement;if(location.pathname!=="/"||sessionStorage.getItem("intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)d.dataset.intro="skip"}catch(e){document.documentElement.dataset.intro="skip"}`;
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${manrope.variable} ${interTight.variable} ${syne.variable} ${geistMono.variable} ${pressStart.variable} ${vt323.variable} antialiased`}
-      >
-        <ViewTransitions>
-          <Providers>{children}</Providers>
-        </ViewTransitions>
-        {/* Vercel Analytics — visitor count + traffic sources, free tier.
-            View at vercel.com/<your-team>/<project>/analytics. */}
-        <Analytics />
-        {/* Vercel Speed Insights — real-user Core Web Vitals (LCP, INP,
-            CLS) from actual visitors. View at .../speed-insights. */}
-        <SpeedInsights />
-      </body>
-    </html>
+    <ViewTransitions>
+      <html lang="en" className={`${host.variable} ${mono.variable}`} suppressHydrationWarning>
+        <head>
+          <script dangerouslySetInnerHTML={{ __html: introGate }} />
+          <noscript><style>{`.intro-screen{display:none}`}</style></noscript>
+        </head>
+        <body>
+          <MotionRoot>{children}</MotionRoot>
+          <Analytics />
+          <SpeedInsights />
+        </body>
+      </html>
+    </ViewTransitions>
   );
 }

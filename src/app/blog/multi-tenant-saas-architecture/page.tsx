@@ -21,8 +21,8 @@ export default function MultiTenantSaaSBlogPost() {
     <FieldNoteLayout
       number="01"
       category="Architecture"
-      title="Multi-tenant SaaS without leaking complexity."
-      description="The hard part is not adding tenant_id to a table. It is making organisation context impossible to forget across data, permissions, jobs, files, and support tooling."
+      title="Multi-tenant SaaS without leaking complexity"
+      description="Adding tenant_id to a table is the easy part. The hard part is making it impossible to forget which organisation you are working in, across data, permissions, jobs, files and support tools."
       date="January 10, 2026"
       readTime="8 minutes"
       toc={toc}

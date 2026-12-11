@@ -1,11 +1,11 @@
-import { PortfolioHome } from "@/components/portfolio/PortfolioHome";
+import { Home } from "@/components/home/Home";
 import { JsonLd } from "@/components/seo/JsonLd";
 
-export default function Home() {
+export default function Page() {
   return (
     <>
       <JsonLd />
-      <PortfolioHome />
+      <Home />
     </>
   );
 }

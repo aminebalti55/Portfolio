@@ -1,12 +1,22 @@
 import type { Metadata } from "next";
-import { HireExperience } from "@/components/hire/HireExperience";
+import { Header } from "@/components/site/Header";
+import { Footer } from "@/components/site/Footer";
+import { StartProject } from "@/components/site/StartProject";
+import { Hire } from "@/components/hire/Hire";
 
 export const metadata: Metadata = {
   title: "Work with Amine",
-  description: "Work directly with Amine Balti to build a new product, improve an existing platform, or untangle a difficult workflow. Remote product engineering from Tunis.",
+  description: "Tell Med Amine Balti what you want to build. Remote product engineering from Tunis, with EU and US overlap.",
   alternates: { canonical: "/hire" },
 };
 
-export default function HirePage() {
-  return <HireExperience />;
+export default function Page() {
+  return (
+    <>
+      <Header />
+      <Hire />
+      <StartProject />
+      <Footer />
+    </>
+  );
 }

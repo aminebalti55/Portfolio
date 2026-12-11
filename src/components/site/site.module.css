@@ -1,0 +1,675 @@
+/* ---------- brand ---------- */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: none;
+}
+.brandLogo {
+  width: 40px;
+  height: 32px;
+}
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.brandText strong {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.brandText span {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  height: 64px;
+  padding: 8px 8px 8px 28px;
+  border: 0;
+  border-radius: var(--r-pill);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.35s var(--ease-out), background-color 0.25s, box-shadow 0.35s var(--ease-out);
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn:active {
+  transform: translateY(0) scale(0.98);
+}
+.dot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #fff;
+  transition: transform 0.45s var(--ease-out);
+}
+.btn:hover .dot {
+  transform: rotate(45deg);
+}
+.cream {
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: 0 14px 40px rgba(255, 77, 0, 0.12);
+}
+.cream:hover {
+  box-shadow: 0 18px 50px rgba(255, 77, 0, 0.22);
+}
+.glass {
+  background: var(--glass-fill);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+  color: #fff;
+}
+.glass .dot {
+  background: rgba(255, 255, 255, 0.12);
+}
+.nav {
+  height: 50px;
+  gap: 14px;
+  padding: 6px 6px 6px 22px;
+  font-size: 15px;
+  line-height: 22px;
+  background: rgba(255, 255, 255, 0.06);
+  -webkit-backdrop-filter: blur(40px);
+  backdrop-filter: blur(40px);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.12);
+}
+.nav .dot {
+  width: 36px;
+  height: 36px;
+}
+.sm {
+  height: 50px;
+  gap: 14px;
+  padding: 6px 6px 6px 22px;
+  font-size: 15px;
+}
+.sm .dot {
+  width: 38px;
+  height: 38px;
+}
+.full {
+  width: 100%;
+}
+
+.arrowDot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #fff;
+  transition: transform 0.45s var(--ease-out), background-color 0.25s;
+}
+.arrowSoft {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.icon {
+  display: inline-block;
+  flex: none;
+  background: currentColor;
+  -webkit-mask: center / contain no-repeat;
+  mask: center / contain no-repeat;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* ---------- header ---------- */
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 27px var(--gutter) 0;
+  pointer-events: none;
+  transition: transform 0.5s var(--ease-out);
+}
+.header > * {
+  pointer-events: auto;
+}
+.header::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: 120px;
+  background: linear-gradient(to bottom, rgba(16, 7, 6, 0.85), rgba(16, 7, 6, 0));
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+  z-index: -1;
+}
+.headerScrolled::before {
+  opacity: 1;
+}
+.headerHidden {
+  transform: translateY(-130%);
+}
+.navPill {
+  display: flex;
+  gap: 2px;
+  padding: 6px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.12);
+}
+.navPill a {
+  padding: 7px 18px;
+  border-radius: var(--r-pill);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.82);
+  transition: background-color 0.25s, color 0.25s;
+}
+.navPill a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+.navPill .navActive {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+}
+.navCta {
+  justify-self: end;
+}
+.menuBtn {
+  display: none;
+  justify-self: end;
+  height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--r-pill);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* ---------- phone menu ---------- */
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px 28px;
+  background: var(--bg);
+  overflow: hidden auto;
+}
+.menuTop {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.menuClose {
+  display: block;
+}
+.menuLinks {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: clamp(80px, 22vh, 190px);
+}
+.menuLinks a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 78px;
+  font-size: 54px;
+  line-height: 60px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.menuDot,
+.menuDotHot {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+}
+.menuDotHot {
+  background: var(--orange);
+}
+.menuFoot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: auto;
+  padding-top: 40px;
+}
+
+.contactRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 15px;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.86);
+}
+.contactRow a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color 0.2s;
+}
+.contactRow a:hover {
+  color: var(--orange);
+}
+
+/* ---------- glow band on top of inner pages ---------- */
+.glowTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 1050px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.glowTop span {
+  position: absolute;
+}
+.glowWide {
+  left: calc(50% - max(1000px, 70%));
+  top: 150px;
+  width: max(2000px, 140%);
+  height: 900px;
+  background: radial-gradient(closest-side, rgba(255, 77, 0, 0.42), rgba(255, 77, 0, 0));
+}
+.glowCore {
+  left: calc(50% - 500px);
+  top: 380px;
+  width: 1000px;
+  height: 460px;
+  background: radial-gradient(closest-side, rgba(255, 128, 31, 0.5), rgba(255, 128, 31, 0));
+}
+.streaks {
+  left: 0;
+  top: 300px;
+  width: 100%;
+  height: 420px;
+  background: url("/images/2026/streak.webp") center 30% / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.5;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 42%, #000 80%, rgba(0, 0, 0, 0.3));
+  mask-image: linear-gradient(to bottom, transparent, #000 42%, #000 80%, rgba(0, 0, 0, 0.3));
+  animation: drift 14s ease-in-out infinite alternate;
+}
+.topShade {
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 260px;
+  background: linear-gradient(to bottom, var(--bg), rgba(16, 7, 6, 0));
+}
+@keyframes drift {
+  from {
+    transform: translateX(-2%) scaleX(1.04);
+  }
+  to {
+    transform: translateX(2%) scaleX(1.04);
+  }
+}
+
+/* ---------- start a project ---------- */
+.start {
+  position: relative;
+  height: 720px;
+  overflow: hidden;
+}
+.startWord {
+  position: absolute;
+  left: 50%;
+  top: 110px;
+  margin: 0 0 0 -630px;
+  font-size: 440px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0.157em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+  user-select: none;
+}
+.startStage {
+  position: absolute;
+  left: 50%;
+  top: 130px;
+  width: 1060px;
+  height: 400px;
+  margin-left: -530px;
+}
+.circle {
+  position: absolute;
+  top: 0;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.circlePitch {
+  left: 0;
+  z-index: 1;
+  padding: 132px 0 0 60px;
+  background: linear-gradient(160deg, #ff7526, #ed4200);
+  box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.25), 0 30px 80px rgba(255, 77, 0, 0.25);
+}
+.circlePitch p {
+  width: 200px;
+  margin: 14px 0 0;
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 500;
+}
+.circleGlass {
+  left: 330px;
+  background: var(--bg-raised);
+}
+.circleImg {
+  object-fit: cover;
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
+.circlePortrait {
+  left: 660px;
+  z-index: 1;
+  background: #261a17;
+}
+.portraitImg {
+  object-fit: cover;
+  object-position: 50% 12%;
+  filter: grayscale(1) contrast(1.05);
+}
+.startCopy {
+  position: absolute;
+  left: 330px;
+  top: 188px;
+  z-index: 2;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+.startCopy h2 {
+  margin: 0;
+  font-size: 64px;
+  line-height: 68px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.startCopy .btn {
+  width: 352px;
+}
+.startEmail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 586px;
+  margin: 0;
+  text-align: center;
+  color: var(--text-2);
+}
+.startEmail a {
+  transition: color 0.2s;
+}
+.startEmail a:hover {
+  color: var(--orange);
+}
+
+/* ---------- footer ---------- */
+.footer {
+  position: relative;
+  padding-top: 64px;
+  overflow: hidden;
+}
+.footRow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+.footRow .contactRow {
+  justify-self: end;
+  color: rgba(255, 255, 255, 0.7);
+}
+.footLinks {
+  display: flex;
+  gap: 40px;
+  font-size: 17px;
+  font-weight: 500;
+}
+.footLinks a {
+  transition: color 0.2s;
+}
+.footLinks a:hover {
+  color: var(--orange);
+}
+.footSmall {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 78px;
+  font-size: 14px;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.55);
+}
+/* giant name: outlined; the glass fill shows through a soft light that follows the mouse */
+@property --fill-r {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+.giant {
+  position: relative;
+  height: 0.75em;
+  margin-top: -0.02em;
+  font-size: min(34.4vw, 496px);
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  user-select: none;
+  --fill-r: 0px;
+  transition: --fill-r 0.7s var(--ease-out);
+}
+.giant:hover {
+  --fill-r: 300px;
+}
+.giant span {
+  display: block;
+}
+/* outline from shadows, not text-stroke: the font's overlapping contours would draw lines inside A and e */
+.giantLine {
+  --c: #8a3f1b;
+  color: var(--bg);
+  text-shadow: 1.5px 0 var(--c), -1.5px 0 var(--c), 0 1.5px var(--c), 0 -1.5px var(--c), 1px 1px var(--c), -1px -1px var(--c), 1px -1px var(--c), -1px 1px var(--c);
+}
+.giantFill {
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  background: url("/images/2026/glass-rings.webp") center 40% / cover no-repeat, linear-gradient(180deg, #cc3d05, #5c1400);
+  background-blend-mode: screen;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-mask-image: radial-gradient(circle var(--fill-r) at var(--mx, 50%) var(--my, 50%), #000 45%, transparent);
+  mask-image: radial-gradient(circle var(--fill-r) at var(--mx, 50%) var(--my, 50%), #000 45%, transparent);
+}
+/* touch screens have no hover: show the name filled */
+@media (hover: none) {
+  .giant {
+    --fill-r: 200vw;
+  }
+}
+
+/* ---------- phone ---------- */
+@media (max-width: 1100px) {
+  .navPill,
+  .navCta {
+    display: none;
+  }
+  .menuBtn {
+    display: block;
+  }
+  .header {
+    grid-template-columns: 1fr auto;
+    padding-top: 22px;
+  }
+  .footRow {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .footRow .contactRow {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 900px) {
+  .glowTop {
+    width: 100%;
+    height: 600px;
+    left: 0;
+    transform: none;
+  }
+  .glowWide {
+    left: -47%;
+    top: -30px;
+    width: 195%;
+    height: 560px;
+  }
+  .glowCore {
+    left: -4%;
+    top: 120px;
+    width: 108%;
+    height: 280px;
+  }
+  .streaks {
+    top: 90px;
+    width: 100%;
+    height: 230px;
+    opacity: 0.55;
+  }
+  .topShade {
+    width: 100%;
+    height: 150px;
+  }
+
+  .start {
+    height: auto;
+    padding: 40px 20px 64px;
+  }
+  .startWord {
+    left: -14px;
+    top: 40px;
+    margin: 0;
+    font-size: 172px;
+  }
+  .startStage {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 350px;
+    max-width: 100%;
+    height: 440px;
+    margin: 0 auto;
+  }
+  .circlePitch {
+    left: -16px;
+    top: 106px;
+    width: 236px;
+    height: 236px;
+    padding: 58px 0 0 36px;
+  }
+  .circlePitch p {
+    width: 140px;
+    font-size: 16px;
+    line-height: 21px;
+  }
+  .circleGlass {
+    left: 186px;
+    top: 42px;
+    width: 170px;
+    height: 170px;
+  }
+  .circlePortrait {
+    left: 166px;
+    top: 196px;
+    width: 204px;
+    height: 204px;
+  }
+  .startCopy {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    align-items: stretch;
+    margin-top: -12px;
+    gap: 22px;
+  }
+  .startCopy h2 {
+    font-size: 44px;
+    line-height: 48px;
+  }
+  .startCopy .btn {
+    width: 100%;
+  }
+  .startEmail {
+    position: static;
+    margin-top: 20px;
+    text-align: left;
+    font-size: 15px;
+  }
+  .footSmall {
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 36px;
+  }
+  .footLinks {
+    gap: 28px;
+    font-size: 16px;
+  }
+  .giant {
+    margin-top: 28px;
+  }
+}
