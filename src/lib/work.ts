@@ -21,9 +21,9 @@ export const featured = {
 };
 
 export const cards: WorkCard[] = [
-  { slug: "invoicebirds", title: "InvoiceBirds", category: "Invoicing and billing app", line: "Proposals, contracts, invoices and card payments in one place, with Birdy, an assistant built on Claude.", meta: "United Kingdom, Feb to Sep 2025", image: "/images/projects/invoicebirds/app-2026/cover-brand.webp" },
+  { slug: "invoicebirds", title: "InvoiceBirds", category: "Invoicing and billing app", line: "Proposals, contracts, invoices and card payments in one place. Birdy, its AI agent, builds an invoice from a voice note or a one-line message.", meta: "United Kingdom, Feb to Sep 2025", image: "/images/projects/invoicebirds/app-2026/cover-brand.webp" },
   { slug: "autoally", title: "AutoAlly", category: "Used-car marketplace", line: "Buyers check the seller and the car before any money moves.", meta: "Remote, 2025", image: "/images/projects/autoally/live-2026/marketplace-listings.png" },
-  { slug: "fledem", title: "FLEDEM for FEV", category: "Fleet analytics platform", line: "Tools FEV engineers use to analyse the data coming off test vehicles.", meta: "Germany, Sep 2025 to Jan 2026", image: "/images/projects/brand-2026/fev.svg", nda: true },
+  { slug: "fledem", title: "FLEDAM for FEV", category: "Fleet analytics platform", line: "Tools FEV engineers use to analyse the data coming off test vehicles.", meta: "Germany, Sep 2025 to Jan 2026", image: "/images/projects/fledem/cover-brand.webp" },
   { slug: "easyrhis", title: "EasyRHIS", category: "HR platform for restaurant groups", line: "Schedules, staff records and payroll for franchise restaurants.", meta: "Tunisia, 2024", image: "/images/projects/easyrhis/cover-brand.webp" },
   { slug: "romorquage", title: "Mont Rapido", category: "Towing service website", line: "Stranded drivers in Montréal reach dispatch and share where they are.", meta: "Montréal, 2025", image: "/images/projects/live-screenshots/romorquage-live-01-hero.png" },
   { slug: "qartia", title: "QARTIA", category: "Olive oil brand website", line: "A website for a Tunisian olive oil brand, in English, French and Arabic.", meta: "Tunisia, 2026", image: "/images/projects/qartia/site-2026/cover-brand.webp" },

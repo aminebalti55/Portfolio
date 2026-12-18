@@ -22,7 +22,7 @@ ${person.name} (also known as ${person.alternateName}) is a ${person.addressCoun
 ## Selected work
 - [Compass](${SITE_URL}/work/compass): Fleet-operations product with GPS telemetry, partner tooling, and a database-grounded assistant (Next.js, Hono, PostgreSQL).
 - [InvoiceBirds](${SITE_URL}/work/invoicebirds): Invoicing and billing workspace covering documents, clients, expenses, reporting, and payments.
-- [FLEDEM](${SITE_URL}/work/fledem): Enterprise fleet analytics and calibration workflows inside a large React and ASP.NET Core product.
+- [FLEDAM](${SITE_URL}/work/fledem): FEV’s fleet and vehicle-measurement platform. Sessions, access control, admin, scripts editor, events and metrics, built with React, ASP.NET Core, MongoDB and SignalR.
 - [EasyRHIS](${SITE_URL}/work/easyrhis): Multi-tenant workforce software used across large franchise networks.
 - [AutoAlly](${SITE_URL}/work/autoally): Used-car marketplace with NestJS services, identity checks, escrow, messaging, and protected transaction flows.
 

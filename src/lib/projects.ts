@@ -50,21 +50,21 @@ export const projects: Project[] = [
     region: "UK · Remote",
     year: "Feb — Sep 2025",
     description:
-      "Billing for freelancers and small businesses: proposals, contracts and invoices in one flow, card payments through Stripe, automatic follow-ups, EU e-invoicing, and Birdy, an assistant built on Claude.",
-    tech: ["Next.js", "Supabase", "Stripe", "Claude", "Tailwind CSS"],
+      "Billing for freelancers and small businesses: proposals, contracts and invoices in one flow, card payments through Stripe, automatic follow-ups, EU e-invoicing, and Birdy, an AI agent that does the busywork inside the app.",
+    tech: ["Next.js", "Supabase", "Stripe", "Tailwind CSS"],
     liveUrl: "https://www.invoicebirds.com/",
   },
   {
     slug: "fledem",
-    title: "FLEDEM",
+    title: "FLEDAM",
     category: "Enterprise Fleet Analytics",
     kind: "client",
     client: "FEV Software GmbH",
     region: "Germany · Remote",
     year: "Sep 2025 — Jan 2026",
     description:
-      "Fleet-analytics platform for FEV Software GmbH — analysis configuration flows, calibration management, and events across a large React + ASP.NET Core codebase processing CAN-signal telemetry.",
-    tech: ["ASP.NET Core", "React", "MongoDB", "SignalR", "Python"],
+      "Fleet and vehicle-measurement platform for FEV Software GmbH: live vehicle tracking, signal configurations, Python analyses, events and plots. I built sign-in and sessions, company-directory access, admin tools, the scripts editor and event and metric definitions.",
+    tech: ["React", "ASP.NET Core", "MongoDB", "SignalR", "Azure", "Plotly"],
   },
   {
     slug: "easyrhis",

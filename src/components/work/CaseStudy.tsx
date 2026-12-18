@@ -32,8 +32,6 @@ export function CaseStudy({ slug }: { slug: string }) {
   const { project } = study;
   const card = cardFor(slug);
   const next = nextCard(slug);
-  const nda = slug === "fledem";
-  const plainHero = nda;
   const when = project.year.replace(" — Present", " to now").replace(" — ", " to ");
   const facts = [
     ["Role", study.role],
@@ -73,9 +71,8 @@ export function CaseStudy({ slug }: { slug: string }) {
             <p className={s.sub}>{slug === "compass" ? study.headline : card.line}</p>
             {project.liveUrl && <Button href={project.liveUrl}>{/website|landing/i.test(project.category) ? "Visit the website" : "Visit the product"}</Button>}
           </div>
-          <div className={`${s.heroShot} ${plainHero ? s.heroPlain : ""}`}>
-            <Image src={study.hero} alt={study.heroAlt} fill priority sizes="(max-width: 900px) 100vw, 1344px" className={plainHero ? s.contain : s.cover} />
-            {nda && <span className={s.nda}>Product screens are under NDA</span>}
+          <div className={s.heroShot}>
+            <Image src={study.hero} alt={study.heroAlt} fill priority sizes="(max-width: 900px) 100vw, 1344px" className={s.cover} />
           </div>
           <dl className={`${s.facts} glass`}>
             {facts.map(([k, v]) => (
