@@ -271,6 +271,23 @@
 .chRight .shot {
   aspect-ratio: 820 / 570;
 }
+/* one tall page screenshot, scrolled inside its frame */
+.scrollPane {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
+}
+.scrollPane:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: -2px;
+}
+.tallImg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .chPortrait {
   grid-template-columns: minmax(0, 420px) minmax(0, 560px);
   justify-content: center;
@@ -549,6 +566,9 @@
   .chFull .shot {
     aspect-ratio: 350 / 240;
     border-radius: var(--r-md);
+  }
+  .chFull .scrollShot {
+    aspect-ratio: 3 / 4;
   }
   .chPortrait .shot {
     width: 70%;

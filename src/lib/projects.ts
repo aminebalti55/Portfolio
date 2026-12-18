@@ -37,7 +37,7 @@ export const projects: Project[] = [
     region: "Tunisia · Remote",
     year: "2026 — Present",
     description:
-      "GPS fleet tracking for Tunisian businesses: a live map, an alerts inbox, zones, maintenance, fuel, vehicle papers and an assistant that answers in French, English and Tunisian Arabic.",
+      "GPS fleet tracking for Tunisian businesses: a live map with trip replay, alerts, traffic fines, zones, fuel and vehicle papers, an assistant that answers in French, English and Tunisian Arabic, and an API for a company’s own software.",
     tech: ["Next.js", "Hono", "TypeScript", "PostgreSQL", "Traccar", "Expo", "AI assistant"],
     liveUrl: "https://www.compasssolutions.ai/",
   },

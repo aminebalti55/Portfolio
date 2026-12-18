@@ -73,6 +73,7 @@ export function WorkPage() {
             <motion.div key="featured" className={s.featured} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, height: 0, marginTop: 0 }} transition={{ duration: 0.6, ease: [0.2, 0.8, 0.2, 1] }}>
               <Image src={featured.image} alt="Compass fleet overview" fill priority sizes="(max-width: 900px) 100vw, 1344px" className={s.featuredImg} />
               <span className={s.featuredShade} aria-hidden="true" />
+              <Link href={`/work/${featured.slug}`} className={s.featuredHit} aria-label="Open the Compass case study" />
               <div className={`${s.panel} glass`}>
                 <img src={featured.logo} alt="Compass Solutions" className={s.panelLogo} />
                 <h2>{featured.title}</h2>

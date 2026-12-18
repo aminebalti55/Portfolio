@@ -4,13 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useTransitionRouter } from "next-view-transitions";
 import { Button, Chip } from "@/components/site/ui";
 import s from "./home.module.css";
 
 const items = [
   { slug: "autoally", name: "AutoAlly", logo: "/images/projects/brand-2026/autoally.webp", screen: "/images/projects/autoally/live-2026/marketplace-listings.png", line: "Buyers check the seller and the car before any money moves.", tech: ["Next.js", "NestJS", "Socket.io", "PostgreSQL"] },
   { slug: "invoicebirds", name: "InvoiceBirds", logo: "/images/projects/brand-2026/invoicebirds.svg", screen: "/images/projects/invoicebirds/current-2026/dashboard.jpg", line: "Proposals, invoices, payments and expenses in one place for small teams.", tech: ["Next.js", "NestJS", "Supabase", "Stripe"] },
-  { slug: "compass", name: "Compass", logo: "/images/projects/brand-2026/compass-white.svg", screen: "/images/projects/compass/app-2026/screen.webp", line: "One live map for the whole fleet, with alerts when something's off.", tech: ["Next.js", "Hono", "PostgreSQL", "Traccar", "Expo"] },
+  { slug: "compass", name: "Compass", logo: "/images/projects/brand-2026/compass-white.svg", screen: "/images/projects/compass/app-2026/cover-card.webp", line: "One live map for the whole fleet, with alerts when something's off.", tech: ["Next.js", "Hono", "PostgreSQL", "Traccar", "Expo"] },
   { slug: "easyrhis", name: "RHIS", logo: "/images/projects/brand-2026/rhis.png", screen: "/images/projects/easyrhis/dashbiard.png", line: "Schedules, staff records and payroll for franchise restaurants.", tech: ["Spring Boot", "Angular", "PostgreSQL"] },
   { slug: "qartia", name: "QARTIA", logo: "/images/projects/brand-2026/qartia.svg", screen: "/images/projects/qartia/site-2026/screen.webp", line: "A Tunisian olive oil brand, online in English, French and Arabic.", tech: ["Next.js", "React", "Tailwind CSS"] },
   { slug: "romorquage", name: "Mont Rapido", logo: "/images/projects/brand-2026/romorquage.webp", screen: "/images/projects/live-screenshots/romorquage-live-01-hero.png", line: "Stranded drivers in Montréal reach dispatch and share where they are.", tech: ["Next.js", "Supabase", "Mapbox"] },
@@ -41,6 +42,7 @@ function place(slot: number, phone: boolean) {
 
 export function WorkArc() {
   const [active, setActive] = useState(2);
+  const router = useTransitionRouter();
   const [phone, setPhone] = useState(false);
 
   useEffect(() => {
@@ -96,9 +98,12 @@ export function WorkArc() {
               initial={false}
               animate={{ x: p.x, y: p.y, rotate: p.rotate, scale: p.scale, opacity: p.opacity }}
               transition={pull ? { duration: 0 } : { type: "spring", stiffness: 70, damping: 18 }}
-              onClick={() => (dragged.current || isActive ? undefined : setActive(i))}
-              tabIndex={isActive ? -1 : 0}
-              aria-label={isActive ? it.name : `Show ${it.name}`}
+              onClick={() => {
+                if (dragged.current) return;
+                if (isActive) router.push(`/work/${it.slug}`);
+                else setActive(i);
+              }}
+              aria-label={isActive ? `Open the ${it.name} case study` : `Show ${it.name}`}
             >
               <span className={`${s.tab} ${isActive ? s.tabHot : ""}`}>
                 {isActive ? <img src={it.logo} alt="" className={s.tabLogo} draggable={false} /> : it.name}
