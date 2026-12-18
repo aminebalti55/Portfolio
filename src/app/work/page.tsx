@@ -5,8 +5,8 @@ import { StartProject } from "@/components/site/StartProject";
 import { WorkPage } from "@/components/work/WorkPage";
 
 export const metadata: Metadata = {
-  title: "Selected Work",
-  description: "Eleven projects by Med Amine Balti: seven built for clients, four of his own. Fleet tracking, invoicing, marketplaces and more.",
+  title: "Work: Web Apps, SaaS and Websites",
+  description: "Eleven projects by Med Amine Balti: fleet tracking, invoicing, a car marketplace, restaurant HR software and multilingual websites, built for clients and as his own products.",
   alternates: { canonical: "/work" },
 };
 

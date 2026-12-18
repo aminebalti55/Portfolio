@@ -11,11 +11,11 @@ const steps = [
   { n: "04", label: "Launch", icon: "rocket-launch" },
 ];
 const skills = [
-  { label: "Full-stack development", icon: "stack" },
-  { label: "SaaS creation", icon: "cloud" },
-  { label: "Design systems", icon: "squares-four" },
+  { label: "Web app development", icon: "stack" },
+  { label: "SaaS development", icon: "cloud" },
+  { label: "Website design", icon: "squares-four" },
   { label: "Performance", icon: "gauge" },
-  { label: "Product thinking", icon: "lightbulb" },
+  { label: "Product strategy", icon: "lightbulb" },
 ];
 
 // Hub geometry in design pixels (desktop 1440x1100, phone 390x860). The M sits in the middle; wires appear once it is switched on.

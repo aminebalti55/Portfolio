@@ -15,7 +15,7 @@ import s from "./case.module.css";
 
 export function caseMetadata(slug: string): Metadata {
   const { project, hero, heroAlt } = getCaseStudy(slug);
-  const title = slug === "qartia" ? "QARTIA — Tunisian olive oil" : `${project.title} — ${project.category} Case Study`;
+  const title = `${project.title} — ${project.category} Case Study`;
   const description = project.description;
   return {
     title, description, alternates: { canonical: `/work/${slug}` },
@@ -32,7 +32,7 @@ export function CaseStudy({ slug }: { slug: string }) {
   const card = cardFor(slug);
   const next = nextCard(slug);
   const nda = slug === "fledem";
-  const plainHero = nda || slug === "qartia";
+  const plainHero = nda;
   const when = project.year.replace(" — Present", " to now").replace(" — ", " to ");
   const facts = [
     ["Role", study.role],
@@ -50,7 +50,7 @@ export function CaseStudy({ slug }: { slug: string }) {
 
   const structured = {
     "@context": "https://schema.org", "@graph": [
-      { "@type": "Article", "@id": `${SITE_URL}/work/${slug}#case-study`, headline: `${project.title}: ${study.headline}`, description: project.description, image: `${SITE_URL}${study.hero}`, mainEntityOfPage: `${SITE_URL}/work/${slug}`, author: { "@type": "Person", name: person.name, url: SITE_URL }, about: { ...(slug === "qartia" ? { "@type": "Brand" } : { "@type": "SoftwareApplication", applicationCategory: "WebApplication", operatingSystem: "Web" }), name: project.title, ...(project.liveUrl ? { url: project.liveUrl } : {}) }, articleSection: project.category, inLanguage: "en", keywords: project.tech.join(", ") },
+      { "@type": "Article", "@id": `${SITE_URL}/work/${slug}#case-study`, headline: `${project.title}: ${study.headline}`, description: project.description, image: `${SITE_URL}${study.hero}`, mainEntityOfPage: `${SITE_URL}/work/${slug}`, author: { "@type": "Person", name: person.name, url: SITE_URL }, about: { ...(slug === "qartia" ? { "@type": "WebSite" } : { "@type": "SoftwareApplication", applicationCategory: "WebApplication", operatingSystem: "Web" }), name: project.title, ...(project.liveUrl ? { url: project.liveUrl } : {}) }, articleSection: project.category, inLanguage: "en", keywords: project.tech.join(", ") },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE_URL }, { "@type": "ListItem", position: 2, name: "Work", item: `${SITE_URL}/work` }, { "@type": "ListItem", position: 3, name: project.title, item: `${SITE_URL}/work/${slug}` }] },
     ],
   };
@@ -70,7 +70,7 @@ export function CaseStudy({ slug }: { slug: string }) {
           <h1 className={s.title}>{project.title}</h1>
           <div className={s.subRow}>
             <p className={s.sub}>{slug === "compass" ? study.headline : card.line}</p>
-            {project.liveUrl && <Button href={project.liveUrl}>Visit the product</Button>}
+            {project.liveUrl && <Button href={project.liveUrl}>{/website|landing/i.test(project.category) ? "Visit the website" : "Visit the product"}</Button>}
           </div>
           <div className={`${s.heroShot} ${plainHero ? s.heroPlain : ""}`}>
             <Image src={study.hero} alt={study.heroAlt} fill priority sizes="(max-width: 900px) 100vw, 1344px" className={plainHero ? s.contain : s.cover} />
@@ -134,7 +134,7 @@ export function CaseStudy({ slug }: { slug: string }) {
           <section id="built" className={`wrap ${s.split} ${s.built}`}>
             <div>
               <h2 className="h2">How it’s built</h2>
-              <p className={s.small}>{study.decisions.length === 3 ? "Three decisions" : "Decisions"} that shaped the engineering.</p>
+              <p className={s.small}>{study.decisions.length === 3 ? "Three choices" : "The choices"} behind how it works.</p>
             </div>
             <ul className={s.decisions}>
               {study.decisions.map((d, i) => (

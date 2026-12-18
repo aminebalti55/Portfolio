@@ -13,11 +13,11 @@ import { HowIWork } from "./HowIWork";
 import s from "./home.module.css";
 
 const services = [
-  { label: "Full-Stack Development", icon: "stack" },
-  { label: "SaaS Creation", icon: "cloud" },
-  { label: "Design Systems", icon: "squares-four" },
-  { label: "Performance", icon: "gauge" },
-  { label: "Product Thinking", icon: "lightbulb" },
+  { label: "Web App Development", icon: "stack" },
+  { label: "SaaS Development", icon: "cloud" },
+  { label: "Website Design", icon: "squares-four" },
+  { label: "Speed & Performance", icon: "gauge" },
+  { label: "Product Strategy", icon: "lightbulb" },
 ];
 
 const companies = [
@@ -31,7 +31,7 @@ const companies = [
 const freelance = [
   { name: "AutoAlly", kind: "Car marketplace", href: "/work/autoally" },
   { name: "Mont Rapido", kind: "Towing service", href: "/work/romorquage" },
-  { name: "QARTIA", kind: "Olive oil brand", href: "/work/qartia" },
+  { name: "QARTIA", kind: "Olive oil website", href: "/work/qartia" },
 ];
 
 const notes = [
@@ -61,13 +61,13 @@ function Hero() {
 
       <div className={s.heroLeft}>
         <p className={`${s.role} ${s.rise}`}>Product engineer</p>
-        <h1 className={`${s.h1} ${s.rise}`}>I build<br />production<br />SaaS</h1>
+        <h1 className={`${s.h1} ${s.rise}`}>I build<br />web apps<br />and SaaS</h1>
         <p className={`${s.avail} ${s.rise}`}>Remote · EU + US overlap</p>
       </div>
 
       <div className={`${s.brief} ${s.rise}`}>
-        <p className={s.statement}>From first decision <span>to production.</span></p>
-        <p className="lead">Senior product engineering for complex SaaS and internal tools, owned end to end.</p>
+        <p className={s.statement}>From the first call <span>to launch day.</span></p>
+        <p className="lead">I design and build web apps, SaaS products and business websites for founders and growing teams.</p>
         <Button href="/hire" className={s.briefBtn}>Start a project</Button>
         <div className={s.heroContact}>
           <a href={`mailto:${socials.email}`}>{socials.email}</a>

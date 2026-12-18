@@ -96,14 +96,15 @@ export const projects: Project[] = [
   {
     slug: "qartia",
     title: "QARTIA",
-    category: "Tunisian olive oil",
+    category: "Olive Oil Brand Website",
     kind: "client",
     client: "QARTIA",
     region: "Tunisia",
     year: "2026",
     description:
-      "QARTIA extra virgin olive oil from Tunisia, shown in its one-litre bottle.",
-    tech: [],
+      "Website design and development for QARTIA, a Tunisian extra virgin olive oil brand: a fast website in English, French and Arabic, with recipes and a quote form for importers.",
+    tech: ["Next.js", "React", "Tailwind CSS", "Vercel"],
+    liveUrl: "https://qartiaoliveoil.com/",
   },
   {
     slug: "romorquage",

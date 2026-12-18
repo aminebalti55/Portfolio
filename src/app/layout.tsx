@@ -15,13 +15,13 @@ export const viewport: Viewport = { themeColor: "#100706", colorScheme: "dark" }
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Med Amine Balti — Product Engineer",
+    default: "Med Amine Balti — Full-Stack Developer for Web Apps & SaaS",
     template: "%s · Med Amine Balti",
   },
   description:
-    "Med Amine Balti is a Tunisia-based product engineer building production SaaS and internal tools end to end with React, Next.js, NestJS and PostgreSQL. Remote, with EU and US overlap.",
+    "Full-stack developer who designs and builds web apps, SaaS products and business websites with Next.js and React. Remote from Tunisia, working with Europe and the US.",
   keywords: [
-    "Med Amine Balti", "product engineer", "full-stack developer", "freelance full-stack engineer",
+    "Med Amine Balti", "full-stack developer", "web app developer", "SaaS developer", "website developer", "product engineer", "freelance full-stack developer", "multilingual website", "Arabic website",
     "hire full-stack developer", "Next.js developer", "React developer",
     "TypeScript", "NestJS", "PostgreSQL", "SaaS developer", "remote contract developer",
   ],
@@ -36,13 +36,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Med Amine Balti — Product Engineer",
-    description: "Senior product engineering for complex SaaS and internal tools, owned end to end.",
+    title: "Med Amine Balti — Full-Stack Developer for Web Apps & SaaS",
+    description: "Web apps, SaaS products and business websites, designed and built from the first call to launch.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Med Amine Balti — Product Engineer",
-    description: "Senior product engineering for complex SaaS and internal tools, owned end to end.",
+    title: "Med Amine Balti — Full-Stack Developer for Web Apps & SaaS",
+    description: "Web apps, SaaS products and business websites, designed and built from the first call to launch.",
   },
   robots: {
     index: true,
