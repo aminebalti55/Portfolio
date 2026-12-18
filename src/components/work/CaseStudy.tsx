@@ -10,6 +10,7 @@ import { Footer } from "@/components/site/Footer";
 import { StartProject } from "@/components/site/StartProject";
 import { GlowTop } from "@/components/site/GlowTop";
 import { Reveal } from "@/components/site/Reveal";
+import { LandingCarousel } from "./LandingCarousel";
 import { ArrowDot, Button, Icon } from "@/components/site/ui";
 import s from "./case.module.css";
 
@@ -110,19 +111,32 @@ export function CaseStudy({ slug }: { slug: string }) {
               {study.note && <p className={s.note}>{study.note}</p>}
             </div>
             {study.chapters.map((c, i) => {
+              if (c.gallery) {
+                return (
+                  <article key={c.id} className={s.chapter}>
+                    <Reveal>
+                      <LandingCarousel
+                        slides={c.gallery}
+                        label={c.title}
+                        head={
+                          <div className={`${s.chCopy} ${s.galleryCopy}`}>
+                            <span className={s.label}>{c.label}</span>
+                            <h3>{c.title}</h3>
+                            <p>{c.body}</p>
+                            {c.detail && <p>{c.detail}</p>}
+                          </div>
+                        }
+                      />
+                    </Reveal>
+                  </article>
+                );
+              }
               const layout = !c.image ? s.chText : c.portrait ? s.chPortrait : i % 3 === 0 ? s.chFull : i % 3 === 1 ? s.chLeft : s.chRight;
               return (
                 <article key={c.id} className={`${s.chapter} ${layout}`}>
-                  {c.image && c.tall && (
-                    <Reveal className={`${s.shot} ${s.scrollShot}`}>
-                      <div className={s.scrollPane} tabIndex={0} role="region" aria-label={c.alt}>
-                        <Image src={c.image} alt={c.alt ?? ""} width={c.tall.width} height={c.tall.height} sizes="(max-width: 900px) 100vw, 1344px" className={s.tallImg} />
-                      </div>
-                    </Reveal>
-                  )}
-                  {c.image && !c.tall && (
+                  {c.image && (
                     <Reveal className={s.shot}>
-                      <Image src={c.image} alt={c.alt ?? ""} fill sizes="(max-width: 900px) 100vw, 1344px" className={c.portrait ? s.contain : s.cover} />
+                      <Image src={c.image} alt={c.alt ?? ""} fill sizes="(max-width: 900px) 100vw, 1344px" quality={90} className={c.portrait ? s.contain : s.cover} />
                     </Reveal>
                   )}
                   <Reveal delay={0.08} className={s.chCopy}>

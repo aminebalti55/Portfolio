@@ -241,8 +241,8 @@
   gap: 24px;
   margin-top: 56px;
 }
-.lower {
-  padding-top: 64px;
+.cell {
+  display: flex;
 }
 
 @media (max-width: 900px) {
@@ -308,8 +308,5 @@
     grid-template-columns: 1fr;
     gap: 14px;
     margin-top: 28px;
-  }
-  .lower {
-    padding-top: 0;
   }
 }

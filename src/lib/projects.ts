@@ -50,8 +50,8 @@ export const projects: Project[] = [
     region: "UK · Remote",
     year: "Feb — Sep 2025",
     description:
-      "A connected billing workspace for freelancers and small businesses, spanning document creation, invoice lifecycle, payments, clients, expenses, and reporting.",
-    tech: ["Next.js", "NestJS", "Supabase", "Stripe", "Tailwind CSS"],
+      "Billing for freelancers and small businesses: proposals, contracts and invoices in one flow, card payments through Stripe, automatic follow-ups, EU e-invoicing, and Birdy, an assistant built on Claude.",
+    tech: ["Next.js", "Supabase", "Stripe", "Claude", "Tailwind CSS"],
     liveUrl: "https://www.invoicebirds.com/",
   },
   {

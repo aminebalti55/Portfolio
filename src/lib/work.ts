@@ -16,17 +16,17 @@ export const featured = {
   title: "Every vehicle in the fleet, tracked live",
   line: "Fleet tracking platform. Tunisia, 2026 to now.",
   chips: ["Next.js", "Hono", "PostgreSQL", "AI assistant"],
-  image: "/images/projects/compass/app-2026/cover-card.webp",
+  image: "/images/projects/compass/app-2026/cover-brand-card.webp",
   logo: "/images/projects/brand-2026/compass-white.svg",
 };
 
 export const cards: WorkCard[] = [
-  { slug: "invoicebirds", title: "InvoiceBirds", category: "Invoicing and billing app", line: "Proposals, invoices, payments and expenses in one place for freelancers and small businesses.", meta: "United Kingdom, Feb to Sep 2025", image: "/images/projects/invoicebirds/current-2026/dashboard.jpg" },
+  { slug: "invoicebirds", title: "InvoiceBirds", category: "Invoicing and billing app", line: "Proposals, contracts, invoices and card payments in one place, with Birdy, an assistant built on Claude.", meta: "United Kingdom, Feb to Sep 2025", image: "/images/projects/invoicebirds/app-2026/cover-brand.webp" },
   { slug: "autoally", title: "AutoAlly", category: "Used-car marketplace", line: "Buyers check the seller and the car before any money moves.", meta: "Remote, 2025", image: "/images/projects/autoally/live-2026/marketplace-listings.png" },
   { slug: "fledem", title: "FLEDEM for FEV", category: "Fleet analytics platform", line: "Tools FEV engineers use to analyse the data coming off test vehicles.", meta: "Germany, Sep 2025 to Jan 2026", image: "/images/projects/brand-2026/fev.svg", nda: true },
-  { slug: "easyrhis", title: "EasyRHIS", category: "HR platform for restaurant groups", line: "Schedules, staff records and payroll for franchise restaurants.", meta: "Tunisia, 2024", image: "/images/projects/easyrhis/dashbiard.png" },
+  { slug: "easyrhis", title: "EasyRHIS", category: "HR platform for restaurant groups", line: "Schedules, staff records and payroll for franchise restaurants.", meta: "Tunisia, 2024", image: "/images/projects/easyrhis/cover-brand.webp" },
   { slug: "romorquage", title: "Mont Rapido", category: "Towing service website", line: "Stranded drivers in Montréal reach dispatch and share where they are.", meta: "Montréal, 2025", image: "/images/projects/live-screenshots/romorquage-live-01-hero.png" },
-  { slug: "qartia", title: "QARTIA", category: "Olive oil brand website", line: "A website for a Tunisian olive oil brand, in English, French and Arabic.", meta: "Tunisia, 2026", image: "/images/projects/qartia/site-2026/cover.webp" },
+  { slug: "qartia", title: "QARTIA", category: "Olive oil brand website", line: "A website for a Tunisian olive oil brand, in English, French and Arabic.", meta: "Tunisia, 2026", image: "/images/projects/qartia/site-2026/cover-brand.webp" },
   { slug: "pulse", title: "Pulse", category: "Lead-finding tool", line: "Twelve lead sources feeding one inbox I can review fast.", meta: "My own product, 2026", image: "/images/projects/pulse/pulse-01-inbox-overview.png", own: true },
   { slug: "fallen-throne", title: "Fallen Throne", category: "Live bidding game", line: "A pixel-art leaderboard where the highest bidder takes the throne.", meta: "My own product, 2026", image: "/images/projects/fallen-throne/live/board-desktop-1440.avif", own: true },
   { slug: "cassandra", title: "Cassandra", category: "Health records app", line: "A private place to keep medical notes and get ready for appointments.", meta: "My own product, 2025", image: "/images/projects/cassandra/dashboard.png", own: true },

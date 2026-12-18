@@ -116,8 +116,8 @@ export function Hire() {
           <Link href="/work" className={s.all}>See all projects <ArrowDot size={44} tone="soft" /></Link>
         </div>
         <div className={s.recentRow}>
-          <Reveal><ProjectCard c={{ ...cardFor("compass"), image: "/images/projects/compass/app-2026/cover-card.webp" }} /></Reveal>
-          <Reveal delay={0.1} className={s.lower}><ProjectCard c={{ ...cardFor("invoicebirds"), image: "/images/projects/invoicebirds/current-2026/builder.jpg" }} /></Reveal>
+          <Reveal className={s.cell}><ProjectCard c={{ ...cardFor("compass"), image: "/images/projects/compass/app-2026/cover-brand.webp" }} /></Reveal>
+          <Reveal delay={0.1} className={s.cell}><ProjectCard c={{ ...cardFor("invoicebirds"), image: "/images/projects/invoicebirds/app-2026/cover-brand.webp" }} /></Reveal>
         </div>
       </section>
     </main>

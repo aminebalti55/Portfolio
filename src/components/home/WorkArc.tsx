@@ -10,10 +10,10 @@ import s from "./home.module.css";
 
 const items = [
   { slug: "autoally", name: "AutoAlly", logo: "/images/projects/brand-2026/autoally.webp", screen: "/images/projects/autoally/live-2026/marketplace-listings.png", line: "Buyers check the seller and the car before any money moves.", tech: ["Next.js", "NestJS", "Socket.io", "PostgreSQL"] },
-  { slug: "invoicebirds", name: "InvoiceBirds", logo: "/images/projects/brand-2026/invoicebirds.svg", screen: "/images/projects/invoicebirds/current-2026/dashboard.jpg", line: "Proposals, invoices, payments and expenses in one place for small teams.", tech: ["Next.js", "NestJS", "Supabase", "Stripe"] },
-  { slug: "compass", name: "Compass", logo: "/images/projects/brand-2026/compass-white.svg", screen: "/images/projects/compass/app-2026/cover-card.webp", line: "One live map for the whole fleet, with alerts when something's off.", tech: ["Next.js", "Hono", "PostgreSQL", "Traccar", "Expo"] },
-  { slug: "easyrhis", name: "RHIS", logo: "/images/projects/brand-2026/rhis.png", screen: "/images/projects/easyrhis/dashbiard.png", line: "Schedules, staff records and payroll for franchise restaurants.", tech: ["Spring Boot", "Angular", "PostgreSQL"] },
-  { slug: "qartia", name: "QARTIA", logo: "/images/projects/brand-2026/qartia.svg", screen: "/images/projects/qartia/site-2026/screen.webp", line: "A Tunisian olive oil brand, online in English, French and Arabic.", tech: ["Next.js", "React", "Tailwind CSS"] },
+  { slug: "invoicebirds", name: "InvoiceBirds", logo: "/images/projects/brand-2026/invoicebirds.svg", screen: "/images/projects/invoicebirds/app-2026/cover-brand.webp", line: "Proposals, contracts, invoices and card payments in one place, with Birdy, an assistant built on Claude.", tech: ["Next.js", "Supabase", "Stripe", "Claude"] },
+  { slug: "compass", name: "Compass", logo: "/images/projects/brand-2026/compass-white.svg", screen: "/images/projects/compass/app-2026/cover-brand.webp", line: "One live map for the whole fleet, with alerts when something's off.", tech: ["Next.js", "Hono", "PostgreSQL", "Traccar", "Expo"] },
+  { slug: "easyrhis", name: "RHIS", logo: "/images/projects/brand-2026/rhis.png", screen: "/images/projects/easyrhis/cover-brand.webp", line: "Schedules, staff records and payroll for franchise restaurants.", tech: ["Spring Boot", "Angular", "PostgreSQL"] },
+  { slug: "qartia", name: "QARTIA", logo: "/images/projects/brand-2026/qartia.svg", screen: "/images/projects/qartia/site-2026/cover-brand.webp", line: "A Tunisian olive oil brand, online in English, French and Arabic.", tech: ["Next.js", "React", "Tailwind CSS"] },
   { slug: "romorquage", name: "Mont Rapido", logo: "/images/projects/brand-2026/romorquage.webp", screen: "/images/projects/live-screenshots/romorquage-live-01-hero.png", line: "Stranded drivers in Montréal reach dispatch and share where they are.", tech: ["Next.js", "Supabase", "Mapbox"] },
 ];
 

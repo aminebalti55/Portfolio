@@ -16,12 +16,10 @@ const filters = [
 ] as const;
 
 // Picture heights from the design, so the two columns stagger instead of lining up.
-const H: Record<string, number> = { invoicebirds: 400, autoally: 306, fledem: 276, easyrhis: 376, romorquage: 376, qartia: 416, pulse: 376, "fallen-throne": 376, cassandra: 306, atlas: 306 };
-
 export function ProjectCard({ c, className }: { c: WorkCard; className?: string }) {
   return (
     <Link href={`/work/${c.slug}`} className={`${s.card} ${className ?? ""}`}>
-      <span className={`${s.pic} ${c.nda || c.contain ? s.picPlain : ""}`} style={{ ["--h" as string]: `${H[c.slug] ?? 340}px` }}>
+      <span className={`${s.pic} ${c.nda || c.contain ? s.picPlain : ""}`}>
         {c.nda ? (
           <>
             <img src={c.image} alt="FEV" className={s.wordmark} />
@@ -47,7 +45,6 @@ export function ProjectCard({ c, className }: { c: WorkCard; className?: string 
 export function WorkPage() {
   const [f, setF] = useState<(typeof filters)[number]["key"]>("all");
   const list = cards.filter(c => (f === "all" ? true : f === "own" ? c.own : !c.own));
-  const cols = [list.filter((_, i) => i % 2 === 0), list.filter((_, i) => i % 2 === 1)];
   const showFeatured = f !== "own";
 
   return (
@@ -92,17 +89,13 @@ export function WorkPage() {
           <p className="lead">Client work first, then the products I built for myself.</p>
         </div>
         <div className={s.cols}>
-          {cols.map((col, ci) => (
-            <div key={ci} className={s.col}>
-              <AnimatePresence mode="popLayout">
-                {col.map(c => (
-                  <motion.div key={c.slug} layout initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.96 }} viewport={{ once: true, margin: "0px 0px -8% 0px" }} transition={{ duration: 0.6, ease: [0.2, 0.8, 0.2, 1] }}>
-                    <ProjectCard c={c} />
-                  </motion.div>
-                ))}
-              </AnimatePresence>
-            </div>
-          ))}
+          <AnimatePresence mode="popLayout">
+            {list.map(c => (
+              <motion.div key={c.slug} className={s.cell} layout initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.96 }} viewport={{ once: true, margin: "0px 0px -8% 0px" }} transition={{ duration: 0.6, ease: [0.2, 0.8, 0.2, 1] }}>
+                <ProjectCard c={c} />
+              </motion.div>
+            ))}
+          </AnimatePresence>
         </div>
       </section>
     </main>

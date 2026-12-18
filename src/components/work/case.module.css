@@ -87,7 +87,7 @@
 .nda {
   position: absolute;
   left: 50%;
-  bottom: 140px;
+  bottom: 48px;
   padding: 8px 16px;
   border-radius: var(--r-pill);
   background: rgba(255, 255, 255, 0.08);
@@ -100,8 +100,8 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
   gap: 24px;
-  width: calc(100% - 120px);
-  margin: -100px auto 0;
+  width: 100%;
+  margin: 24px 0 0;
   padding: 26px 40px;
   border-radius: 32px;
   background: rgba(16, 7, 6, 0.55);
@@ -271,22 +271,74 @@
 .chRight .shot {
   aspect-ratio: 820 / 570;
 }
-/* one tall page screenshot, scrolled inside its frame */
-.scrollPane {
-  position: absolute;
-  inset: 0;
-  overflow-y: auto;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
+/* landing page sections in a sideways strip */
+.galleryHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
 }
-.scrollPane:focus-visible {
+.galleryCopy {
+  max-width: 660px;
+}
+.galleryArrows {
+  display: flex;
+  flex: none;
+  gap: 8px;
+}
+.galleryArrows button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition: transform 0.3s var(--ease-out), opacity 0.2s;
+}
+.galleryArrows button:hover:not(:disabled) {
+  transform: scale(1.06);
+}
+.galleryArrows button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.galleryArrows .galleryHot {
+  background: var(--orange);
+}
+.galleryTrack {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+.galleryTrack::-webkit-scrollbar {
+  display: none;
+}
+.galleryTrack[data-dragging] {
+  scroll-snap-type: none;
+  cursor: grabbing;
+}
+.galleryTrack:focus-visible {
   outline: 2px solid var(--orange);
-  outline-offset: -2px;
+  outline-offset: 6px;
+  border-radius: var(--r-xl);
 }
-.tallImg {
-  display: block;
-  width: 100%;
-  height: auto;
+.gallerySlide {
+  position: relative;
+  flex: 0 0 min(76%, 1000px);
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: var(--r-xl);
+  background: #000;
+  scroll-snap-align: start;
 }
 .chPortrait {
   grid-template-columns: minmax(0, 420px) minmax(0, 560px);
@@ -567,8 +619,18 @@
     aspect-ratio: 350 / 240;
     border-radius: var(--r-md);
   }
-  .chFull .scrollShot {
-    aspect-ratio: 3 / 4;
+  .galleryHead {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .galleryTrack {
+    gap: 12px;
+    margin-top: 28px;
+  }
+  .gallerySlide {
+    flex-basis: 86%;
+    border-radius: var(--r-md);
   }
   .chPortrait .shot {
     width: 70%;
