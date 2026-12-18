@@ -798,9 +798,123 @@
   transform: scale(1.12);
 }
 
-/* ================= testimonials (gated) ================= */
+/* ================= testimonials ================= */
 .quotes {
-  padding-block: var(--section);
+  padding-block: 88px 104px;
+}
+.quotesHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+}
+.quotesHead :global(.lead) {
+  width: 352px;
+  margin-top: 8px;
+}
+.quoteRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+  margin: 72px auto 0;
+  padding-block: 0;
+  list-style: none;
+}
+.quote:nth-child(even) {
+  margin-top: 48px;
+}
+.quote figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 392px;
+  margin: 0;
+  padding: 28px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.quoteHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+}
+.quotePhoto {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.quoteLogo {
+  width: auto;
+  height: 22px;
+  filter: grayscale(1) brightness(2.2);
+  opacity: 0.72;
+}
+.quoteBrand {
+  font-size: 17px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+}
+.quote blockquote {
+  flex: 1;
+  margin: -4px 0 0;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.92);
+}
+.quote figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.quote figcaption strong {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 500;
+}
+.quote figcaption span {
+  font-size: 14px;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.55);
+}
+@media (max-width: 1240px) {
+  .quoteRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .quote:nth-child(even) {
+    margin-top: 0;
+  }
+}
+@media (max-width: 900px) {
+  .quotesHead {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .quotesHead :global(.lead) {
+    width: auto;
+  }
+  .quoteRow {
+    display: flex;
+    gap: 12px;
+    margin-top: 40px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+  .quote {
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+  }
+  .quote figure {
+    height: 100%;
+    min-height: 380px;
+  }
 }
 
 /* ================= notes ================= */

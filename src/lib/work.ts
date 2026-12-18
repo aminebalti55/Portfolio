@@ -16,7 +16,7 @@ export const featured = {
   title: "Every vehicle in the fleet, tracked live",
   line: "Fleet tracking platform. Tunisia, 2026 to now.",
   chips: ["Next.js", "Hono", "PostgreSQL", "AI assistant"],
-  image: "/images/projects/compass/current-2026/overview.jpg",
+  image: "/images/projects/compass/app-2026/cover-card.webp",
   logo: "/images/projects/brand-2026/compass-white.svg",
 };
 

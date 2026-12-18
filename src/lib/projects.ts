@@ -37,8 +37,8 @@ export const projects: Project[] = [
     region: "Tunisia · Remote",
     year: "2026 — Present",
     description:
-      "A production control plane for fleet operations: GPS telemetry, driver, fuel, and maintenance workflows, partner access, and an AI assistant grounded in operational data.",
-    tech: ["Next.js", "Hono", "TypeScript", "PostgreSQL", "Real-time map", "AI assistant", "RBAC"],
+      "GPS fleet tracking for Tunisian businesses: a live map, an alerts inbox, zones, maintenance, fuel, vehicle papers and an assistant that answers in French, English and Tunisian Arabic.",
+    tech: ["Next.js", "Hono", "TypeScript", "PostgreSQL", "Traccar", "Expo", "AI assistant"],
     liveUrl: "https://www.compasssolutions.ai/",
   },
   {

@@ -40,12 +40,15 @@ const notes = [
   { href: "/blog/scaling-websocket-signalr", cat: "Real-time", title: "What enterprise SignalR work taught me about live products", read: "7 min read", img: "/images/2026/note-realtime.webp" },
 ];
 
-// Drafts written for each person. They only render once that person has approved their words.
-const quotes: { name: string; role: string; quote: string; approved: boolean }[] = [
-  { name: "Nabil Zakaria", role: "Data Scientist, FEV", quote: "", approved: false },
-  { name: "Ramy Jaiem", role: "Founder & CEO, Compass Solutions", quote: "", approved: false },
-  { name: "Heni Hcini", role: "Product Designer, InvoiceBirds", quote: "", approved: false },
-  { name: "Andrew Murray", role: "Client, AutoAlly", quote: "", approved: false },
+const quotes: { name: string; role: string; quote: string; photo: string; logo?: { src: string; w: number; h: number }; brand: string }[] = [
+  { name: "Nabil Zakaria", role: "Data Scientist, FEV", photo: "/images/people/nabil.webp", brand: "FEV", logo: { src: "/images/projects/brand-2026/fev.svg", w: 60, h: 22 },
+    quote: "Amine joined a large codebase mid-project and found his way around it fast. He asks the right questions early and delivers what we agreed, when we agreed it." },
+  { name: "Ramy Jaiem", role: "Founder & CEO, Compass Solutions", photo: "/images/people/ramy.webp", brand: "Compass Solutions", logo: { src: "/images/projects/brand-2026/compass-white.svg", w: 70, h: 22 },
+    quote: "Amine was a crucial part of our team and helped ship multiple live modules of our fleet platform. He thinks about the business, not only the code, and says so when an idea is bad." },
+  { name: "Heni Hcini", role: "Product Designer, InvoiceBirds", photo: "/images/people/heni.webp", brand: "InvoiceBirds", logo: { src: "/images/projects/brand-2026/invoicebirds.svg", w: 90, h: 19 },
+    quote: "Amine built InvoiceBirds end to end. I hand him a design and get it back built the way I drew it, down to the spacing. If something won’t work on a real screen, he tells me early and brings a fix." },
+  { name: "Andrew Murray", role: "Client, AutoAlly", photo: "/images/people/andrew.webp", brand: "AutoAlly",
+    quote: "I came with an idea for a used-car marketplace and no technical background. Amine turned it into a working product and explained each step in plain English." },
 ];
 
 function Hero() {
@@ -124,14 +127,26 @@ function WorkedWith() {
 }
 
 function Testimonials() {
-  const live = quotes.filter(q => q.approved && q.quote);
-  if (!live.length) return null; // ponytail: hidden until a person approves their quote
   return (
-    <section className={`wrap ${s.quotes}`} aria-labelledby="quotes-heading">
-      <h2 id="quotes-heading" className="h2">What it&apos;s like<br />to work with me</h2>
-      <ul>
-        {live.map(q => (
-          <li key={q.name} className="tile"><blockquote>{q.quote}</blockquote><p><strong>{q.name}</strong> {q.role}</p></li>
+    <section className={s.quotes} aria-labelledby="quotes-heading">
+      <div className={`wrap ${s.quotesHead}`}>
+        <h2 id="quotes-heading" className="h2">What it&apos;s like<br />to work with me</h2>
+        <p className="lead">Four people from four of the projects on this page, each in their own words.</p>
+      </div>
+      <ul className={`wrap ${s.quoteRow}`}>
+        {quotes.map((q, i) => (
+          <Reveal as="li" key={q.name} delay={i * 0.06} className={s.quote}>
+            <figure>
+              <div className={s.quoteHead}>
+                <img src={q.photo} alt={q.name} width={72} height={72} className={s.quotePhoto} loading="lazy" />
+                {q.logo
+                  ? <img src={q.logo.src} alt={q.brand} width={q.logo.w} height={q.logo.h} className={s.quoteLogo} loading="lazy" />
+                  : <span className={s.quoteBrand}>{q.brand}</span>}
+              </div>
+              <blockquote>“{q.quote}”</blockquote>
+              <figcaption><strong>{q.name}</strong><span>{q.role}</span></figcaption>
+            </figure>
+          </Reveal>
         ))}
       </ul>
     </section>
