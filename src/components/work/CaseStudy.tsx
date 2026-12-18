@@ -141,7 +141,7 @@ export function CaseStudy({ slug }: { slug: string }) {
           <section id="built" className={`wrap ${s.split} ${s.built}`}>
             <div>
               <h2 className="h2">How it’s built</h2>
-              <p className={s.small}>{study.decisions.length === 3 ? "Three choices" : "The choices"} behind how it works.</p>
+              <p className={s.small}>The engineering under the screens, and why.</p>
             </div>
             <ul className={s.decisions}>
               {study.decisions.map((d, i) => (
