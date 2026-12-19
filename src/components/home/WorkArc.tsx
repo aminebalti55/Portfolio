@@ -9,7 +9,7 @@ import { Button, Chip } from "@/components/site/ui";
 import s from "./home.module.css";
 
 const items = [
-  { slug: "autoally", name: "AutoAlly", logo: "/images/projects/brand-2026/autoally.webp", screen: "/images/projects/autoally/live-2026/marketplace-listings.png", line: "Buyers check the seller and the car before any money moves.", tech: ["Next.js", "NestJS", "Socket.io", "PostgreSQL"] },
+  { slug: "fledem", name: "FEV", logo: "/images/projects/brand-2026/fev.svg", screen: "/images/projects/fledem/cover-brand.webp", line: "FEV engineers follow their test vehicles live and analyse the data they record.", tech: ["React", "ASP.NET Core", "MongoDB", "SignalR"] },
   { slug: "invoicebirds", name: "InvoiceBirds", logo: "/images/projects/brand-2026/invoicebirds.svg", screen: "/images/projects/invoicebirds/app-2026/cover-brand.webp", line: "Proposals, contracts, invoices and card payments in one place. Birdy, its AI agent, builds an invoice from a voice note or a one-line message.", tech: ["Next.js", "Supabase", "Stripe", "Tailwind CSS"] },
   { slug: "compass", name: "Compass", logo: "/images/projects/brand-2026/compass-white.svg", screen: "/images/projects/compass/app-2026/cover-brand.webp", line: "One live map for the whole fleet, with alerts when something's off.", tech: ["Next.js", "Hono", "PostgreSQL", "Traccar", "Expo"] },
   { slug: "easyrhis", name: "RHIS", logo: "/images/projects/brand-2026/rhis.png", screen: "/images/projects/easyrhis/cover-brand.webp", line: "Schedules, staff records and payroll for franchise restaurants.", tech: ["Spring Boot", "Angular", "PostgreSQL"] },
