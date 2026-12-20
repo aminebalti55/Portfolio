@@ -52,7 +52,7 @@ export function WorkPage() {
       <GlowTop />
       <section className={`wrap ${s.hero}`}>
         <div className={s.heroTop}>
-          <p className={s.intro}>Eleven projects. Seven built for clients, four of my own. Open one to see what the product does and what my part was.</p>
+          <p className={s.intro}>Twelve projects. Seven built for clients, five of my own. Open one to see what the product does and what my part was.</p>
           <div className={`${s.filter} glass`} role="tablist" aria-label="Filter projects">
             {filters.map(x => (
               <button key={x.key} role="tab" aria-selected={f === x.key} className={f === x.key ? s.on : undefined} onClick={() => setF(x.key)}>
