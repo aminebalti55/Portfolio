@@ -109,12 +109,12 @@ export const projects: Project[] = [
   {
     slug: "corpsdor",
     title: "Le Corps d’Or",
-    category: "Health Brand Website",
+    category: "Health Wearables Website",
     kind: "personal",
     region: "Tunisia",
     year: "2026",
     description:
-      "Brand and website for Le Corps d’Or, a Tunisian glucose patch and its app: ten pages in French, English and Arabic, with clear per-patch pricing, the coming collection and a waitlist.",
+      "Brand and website for Le Corps d’Or, a Tunisian health wearables brand: a glucose patch first, then a ring, a bracelet and a chest strap, all read in one app. Ten pages in French, English and Arabic, with clear per-patch pricing and a waitlist.",
     tech: ["Next.js", "React", "Tailwind CSS", "Motion", "Vercel"],
     liveUrl: "https://corpsdor.com/",
   },
