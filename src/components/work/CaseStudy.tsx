@@ -49,7 +49,7 @@ export function CaseStudy({ slug }: { slug: string }) {
 
   const structured = {
     "@context": "https://schema.org", "@graph": [
-      { "@type": "Article", "@id": `${SITE_URL}/work/${slug}#case-study`, headline: `${project.title}: ${study.headline}`, description: project.description, image: `${SITE_URL}${study.hero}`, mainEntityOfPage: `${SITE_URL}/work/${slug}`, author: { "@type": "Person", name: person.name, url: SITE_URL }, about: { ...(slug === "qartia" ? { "@type": "WebSite" } : { "@type": "SoftwareApplication", applicationCategory: "WebApplication", operatingSystem: "Web" }), name: project.title, ...(project.liveUrl ? { url: project.liveUrl } : {}) }, articleSection: project.category, inLanguage: "en", keywords: project.tech.join(", ") },
+      { "@type": "Article", "@id": `${SITE_URL}/work/${slug}#case-study`, headline: `${project.title}: ${study.headline}`, description: project.description, image: `${SITE_URL}${study.hero}`, mainEntityOfPage: `${SITE_URL}/work/${slug}`, author: { "@type": "Person", name: person.name, url: SITE_URL }, about: { ...(slug === "qartia" || slug === "corpsdor" ? { "@type": "WebSite" } : { "@type": "SoftwareApplication", applicationCategory: "WebApplication", operatingSystem: "Web" }), name: project.title, ...(project.liveUrl ? { url: project.liveUrl } : {}) }, articleSection: project.category, inLanguage: "en", keywords: project.tech.join(", ") },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE_URL }, { "@type": "ListItem", position: 2, name: "Work", item: `${SITE_URL}/work` }, { "@type": "ListItem", position: 3, name: project.title, item: `${SITE_URL}/work/${slug}` }] },
     ],
   };

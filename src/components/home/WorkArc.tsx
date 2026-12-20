@@ -14,6 +14,7 @@ const items = [
   { slug: "compass", name: "Compass", logo: "/images/projects/brand-2026/compass-white.svg", screen: "/images/projects/compass/app-2026/cover-brand.webp", line: "One live map for the whole fleet, with alerts when something's off.", tech: ["Next.js", "Hono", "PostgreSQL", "Traccar", "Expo"] },
   { slug: "easyrhis", name: "RHIS", logo: "/images/projects/brand-2026/rhis.png", screen: "/images/projects/easyrhis/cover-brand.webp", line: "Schedules, staff records and payroll for franchise restaurants.", tech: ["Spring Boot", "Angular", "PostgreSQL"] },
   { slug: "qartia", name: "QARTIA", logo: "/images/projects/brand-2026/qartia.svg", screen: "/images/projects/qartia/site-2026/cover-brand.webp", line: "A Tunisian olive oil brand, online in English, French and Arabic.", tech: ["Next.js", "React", "Tailwind CSS"] },
+  { slug: "corpsdor", name: "Le Corps d’Or", logo: "/images/projects/brand-2026/corpsdor.svg", screen: "/images/projects/corpsdor/site-2026/cover-brand.webp", line: "A glucose patch brand from Tunisia, online in French, English and Arabic.", tech: ["Next.js", "Tailwind CSS", "Motion"] },
   { slug: "romorquage", name: "Mont Rapido", logo: "/images/projects/brand-2026/romorquage.webp", screen: "/images/projects/romorquage/cover-brand.webp", line: "Stranded drivers in Montréal reach dispatch and share where they are.", tech: ["Next.js", "Supabase", "Mapbox"] },
 ];
 

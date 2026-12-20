@@ -107,6 +107,18 @@ export const projects: Project[] = [
     liveUrl: "https://qartiaoliveoil.com/",
   },
   {
+    slug: "corpsdor",
+    title: "Le Corps d’Or",
+    category: "Health Brand Website",
+    kind: "personal",
+    region: "Tunisia",
+    year: "2026",
+    description:
+      "Brand and website for Le Corps d’Or, a Tunisian glucose patch and its app: ten pages in French, English and Arabic, with clear per-patch pricing, the coming collection and a waitlist.",
+    tech: ["Next.js", "React", "Tailwind CSS", "Motion", "Vercel"],
+    liveUrl: "https://corpsdor.com/",
+  },
+  {
     slug: "romorquage",
     title: "Remorquage Mont Rapido",
     category: "Towing Service · Landing Page",
